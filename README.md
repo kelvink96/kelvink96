@@ -78,14 +78,6 @@ Check out more of my open source projects here - [Design Sparx](https://github.c
 </details>
 
 <details>
-  <summary>Github Stats</summary>
-  
-  ## Github Stats
-  [![](https://github-readme-stats.vercel.app/api?username=kelvink96&theme=yeblu&show_icons=true&count_private=true) ](https://github.com/kelvink96/github-readme-stats)
-  [![](https://github-readme-stats.vercel.app/api/top-langs/?username=kelvink96&theme=yeblu&layout=compact)](https://github.com/kelvink96/github-readme-stats) 
-</details>
-
-<details>
   <summary>Roadmap.sh</summary>
   
   ## Roadmap.sh
